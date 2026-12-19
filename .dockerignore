@@ -1,0 +1,23 @@
+# Git
+.git
+.gitignore
+
+# Docker
+.docker
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+menv/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
